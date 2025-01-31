@@ -1,4 +1,4 @@
-We support data from [[Supported-Chains|these chains]]
+We support data from [[these chains|Supported-Chains]]
 # Ad content guidelines
 sizing
 
