@@ -3,6 +3,9 @@
 SDK source code and example code can be found here:
 https://github.com/PrismAgents/advertising-sdk
 
+A running demo can be found here:
+https://prismprotocol.xyz/client 
+
 Gettins started with the Prism SDK
 
 The prism SDK is now supported for any Javascript website.
