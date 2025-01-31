@@ -1,4 +1,5 @@
-We support data from [[these chains|Supported-Chains]]
+We support data from [[these chains|Supported-Chains]] to determine visitor's interests.
+
 # Ad content guidelines
 sizing
 
