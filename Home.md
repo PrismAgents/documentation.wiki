@@ -6,7 +6,7 @@ TINT is a web3 advertising network for the Berachain ecosystem, and the first ap
 
 Each advertiser sets up one or more campaigns with bidding strategies, and a budget, based on the on-chain interests of the visitors they would like to target.
 
-When a visitor visits a publisher's site, a private auction is performed by autonomous agents representing each created campaign. The winner pays the winning auction bid to the publisher. For efficiency, payments are settled (on-chain) approximately once every 24 hours.
+When a visitor visits a publisher's site, a private auction is performed by autonomous agents representing each created campaign. The winner pays the winning auction bid to the publisher. For efficiency, payments are settled (on-chain) approximately once every 24 hours or when enough payments for ad impressions have accrued to a publisher.
 
 Create ad content, preferably consistent with the culture of Berachain: (mostly) tasteful and funny memes, PvE etc.
 
@@ -16,4 +16,10 @@ For the closed beta onboarding of publishers will be done on a bespoke basis.  P
 * submit an address to which payments for ad impressions will accrue
 * incorporate the publisher SDK into their website.
 
+For efficiency, payments are settled (on-chain) approximately once every 24 hours or when enough payments for ad impressions have accrued to a publisher.
+
+#How to reach us
+
 If you're part of the closed beta then you already know how to find us.
+
+We're happy to take feedback, complaints, and feature requests
