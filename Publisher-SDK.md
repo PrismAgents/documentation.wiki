@@ -6,11 +6,11 @@ https://github.com/PrismAgents/advertising-sdk
 A running demo can be found here:
 https://prismprotocol.xyz/client 
 
-Gettins started with the Prism SDK
+## Getting started with the Prism SDK
 
-The prism SDK is now supported for any Javascript website.
+The Tint SDK is supported for any Javascript website, and does not require back-end integration by publishers 🥳
 
-To whitelist a wallet to receive rewards/profit from displaying ads on your website refer to the publishers section and register as a publisher.
+To whitelist a wallet to receive rewards/profit from displaying ads on your website contact us.
 
 ```
 npm install @Prismclient
