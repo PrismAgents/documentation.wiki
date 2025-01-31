@@ -18,8 +18,9 @@ For the closed beta onboarding of publishers will be done on a bespoke basis.  P
 * submit an address to which payments for ad impressions will accrue
 * incorporate the publisher SDK into their website.
 
-#How to reach us
+# How to reach us
+
+We're happy to take your questions, feedback, complaints, and feature requests.
 
 If you're part of the closed beta then you already know how to find us.
 
-We're happy to take feedback, complaints, and feature requests
