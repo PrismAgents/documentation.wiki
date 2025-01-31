@@ -1,5 +1,4 @@
-asdf
-
+We support data from [[Supported-Chains|these chains]]
 # Ad content guidelines
 sizing
 
