@@ -1,5 +1,5 @@
 TINT is a web3 advertising network for the Berachain ecosystem, and the first application launching on Prism Protocol. We'll be the exclusive ad provider on Beratrail (the official block explorer) and BGT Station (baseplate infra). We are also landing partnerships with most of the major Berachain projects including:
-* Infrastructure & Community destinations which get a lot of visitor traffic, but little-to-no revenue per visit. TINT enables them to monetize each visit by serving ads. We refer to these as "publishers".
+* Infrastructure & Community destinations get a lot of visitor traffic, but little-to-no revenue per visit. TINT enables them to monetize each visit by serving ads. We refer to these as "publishers".
 * Revenue generating dApps who want to acquire more users or raise awareness by running targeted ads based on visitor's on-chain activity (all while preserving privacy using Programmable Cryptography). We refer to these as "advertisers".
 
 Note: For efficiency, payments are settled (on-chain) approximately once every 24 hours or when enough payments for ad impressions have accrued to a publisher.
