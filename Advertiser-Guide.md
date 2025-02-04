@@ -59,5 +59,8 @@ You can view a list of your campaigns here https://prismprotocol.xyz/list-campai
 * Total Clickthroughs
 * Status
 
+### Cancelling the campaign
+There's a trashcan button under the Actions section of the Advertiser dashboard. Press it to stop the corresponding campaign. This would likely be used only in emergency situations. 
+
 ### Topping up your campaign's budget
 You can top up active campaigns by clicking the small button under "Actions" on the far right of the corresponding campaign. This allows you to continue running a campaign beyond its original budget.
