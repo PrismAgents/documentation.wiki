@@ -12,11 +12,15 @@ When a visitor visits a publisher's site, a private auction is performed by auto
 
 Create ad content, preferably consistent with the culture of Berachain: (mostly) tasteful and funny memes, PvE etc.
 
+[[Learn more here.|Advertiser-Guide]]
+
 # Publishers
 
 For the closed beta onboarding of publishers will be done on a bespoke basis.  Publishers need to do 2 things:
 * submit an address to which payments for ad impressions will accrue
 * incorporate the publisher SDK into their website.
+
+[[Learn more here.|Publisher-Guide]]
 
 # How to reach us
 
