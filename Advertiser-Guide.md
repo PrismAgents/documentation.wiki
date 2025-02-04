@@ -38,6 +38,7 @@ The following types of conditions are currently supported with more coming soon:
 * Wallet balance - the amount of $HONEY in the visitor's wallet. It will match if the visitor's $HONEY balance is greater than or equal to the value you choose.
 * Total USD Value - the estimated net worth (denominated in USD) of the visitor's wallet. It will match if the visitor's net worth is greater than or equal to the value you choose.
 * Owns NFT - type in the name of the NFT collection you want the ad viewer to hold, and the corresponding amount that your campaign will bid if they hold one or more of those NFTs.
+* Any wallet - this option allows you to bid on any visitor, even one with no on-chain history. Typically, the bids for these visitors will be much lower than for visitors with activity, allowing advertisers to go for quality over quality of ad viewers.
 
 
 NOTE: in the event that the ad viewer's profile matches multiple conditions you have set up, the HIGHEST bid among the matching conditions will be used as your max bid for this ad viewer.
