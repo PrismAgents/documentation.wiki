@@ -25,9 +25,13 @@ NOTE: To reduce the number of transactions on Berachain mainnet, you will be cre
 
 ## Claiming ad revenue
 
-Once the profit is worthwhile for you to claim, click the button under actions. 
+Once the profit is worthwhile for you to claim, click the "$" button under the Actions section. 
 
 NOTE: this will initiate a transaction on Berachain to claim the accrued revenue to the connected wallet.
+
+## Stop publishing
+
+You can remove your site as a TINT ads publisher by hitting the trashcan button on the far right under the Actions section.
 
 # Integrating the SDK
 
