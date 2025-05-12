@@ -4,7 +4,7 @@ We support data from [[these chains|Supported-Chains]] to determine visitor's in
 
 Ad content has to conform to the most standard banner ad format:
 * 300 x 250 pixels
-* jpeg, gif, or animated gif
+* png, jpeg, gif, or animated gif
 * try to keep content under a few hundred kb for loading time since these will be coming from your hosted IPFS
 
 ## Notes
