@@ -1,89 +1,109 @@
-# Introduction
+# Prism SDK
 
-SDK source code and example code can be found here:
-https://github.com/PrismAgents/advertising-sdk
+TypeScript client for [Prism protocol](https://www.prismprotocol.xyz/) onchain advertising. Prism Engine finds high-value users for your campaign using on-chain data. Compete in a real-time auction and display your ads to relevant users.
 
-A running demo can be found here:
-https://prismprotocol.xyz/client 
-
-## Getting started with the Prism SDK
-
-The Tint SDK is supported for any Javascript website, and does not require back-end integration by publishers 🥳
-
-To whitelist a wallet to receive rewards/profit from displaying ads on your website contact us.
-
-```
-npm install @Prismclient
-
-const client = new PrismClient(publisherAddress,websiteUrl);
-```
-The SDK will verify the address is whitelisted in the prism contract and the website submited is enabled in the prism SDK to allow for auctions to be triggered from it.
-
-# Publisher SDK
-## Importing and Initializing PrismClient
-
-Before you can use the `PrismClient`, ensure that the publisher address and publisher website URL are whitelisted by the Prism Protocol team. This is essential to utilize the SDK for publishing ads and generating revenue.
-
-To import and initialize the `PrismClient`, follow these steps:
-
-1. Import the `PrismClient` in your component:
-   ```typescript
-   import { PrismClient } from '../../../src/PrismClient';
-   ```
-
-2. Initialize the `PrismClient` with your publisher address and website URL:
-   ```typescript
-   const prismClient = new PrismClient(publisherReceiverAddress, examplePublishingWebsite);
-   ```
-
-3. **Important:** The methods on the `PrismClient` must be called to submit feedback, reviews, and clicks. This is crucial for tracking the analytics of your publishing websites and the displayed ads on the Prism Protocol publishers' space. Additionally, it allows you to claim the profit as a publisher.
-
-Make sure to handle the responses from these methods appropriately to ensure accurate tracking and feedback submission.
-
-# Example App
-
-This is a [RainbowKit](https://rainbowkit.com) + [wagmi](https://wagmi.sh) + [Next.js](https://nextjs.org/) project bootstrapped with [`create-rainbowkit`](/packages/create-rainbowkit).
-
-## Getting Started
-
-First, run the development server:
+## Installation
 
 ```bash
-npm run dev
+npm install prism-sdk
+# or
+yarn add prism-sdk
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Auth
+- Address whitelisted: Please refer to the [Prism Protocol documentation](https://github.com/PrismAgents/documentation/wiki/TINT-Home) for more information on how to get whitelisted as publisher.
 
-You can start editing the page by modifying `pages/index.tsx`. The page auto-updates as you edit the file.
+## Publisher SDK Demo
 
-## Running the Example App
+- [Publisher website](https://prism-ads-publisher-1.netlify.app/)
+- Implementation [example](https://github.com/PrismAgents/advertising-sdk-publisher-demo/blob/main/src/pages/index.tsx) with NextJS
 
-To run the example app, follow these steps:
+## Usage
 
-1. Ensure you have all dependencies installed by running:
-   ```bash
-   npm install
-   ```
+### Import and Initialize
 
-2. Start the development server:
-   ```bash
-   npm run dev
-   ```
+```typescript
+import { PrismClient, PrismWinner } from 'prism-sdk';
+```
 
-3. Open [http://localhost:3002](http://localhost:3002) in your browser to view the example app.
+### Get Auction Winner Campaign from Nitro Enclave TEE
 
-## Learn More
+```typescript
+// Trigger auction React example
+useEffect(() => {
+    const fetchData = async () => {
+      if (address) {
+        const winner: PrismWinner = await PrismClient.auction(
+          publisherAddress,
+          publisherDomain,
+          address
+        );
+        setPrismWinner(winner);
+      }
+    };
+    fetchData();
+}, [address]);
+```
 
-To learn more about this stack, take a look at the following resources:
+Auction Response: PrismWinner
+```typescript
+interface PrismWinner {
+    jwt_token: string; // SDK will add jwt token to clicks and impressions calls
+    bannerIpfsUri: string;
+    campaignId: string;
+    campaignName: string;
+    url: string;
+}
+```
 
-- [RainbowKit Documentation](https://rainbowkit.com) - Learn how to customize your wallet connection flow.
-- [wagmi Documentation](https://wagmi.sh) - Learn how to interact with Ethereum.
-- [Next.js Documentation](https://nextjs.org/docs) - Learn how to build a Next.js application.
+**Important:** The methods clicks/impressions on the `PrismClient` are crucial for tracking and claiming publishers profit.
 
-You can check out [the RainbowKit GitHub repository](https://github.com/rainbow-me/rainbowkit) - your feedback and contributions are welcome!
+### Register ads impressions
 
-## Deploy on Vercel
+```typescript
+// Register impressions
+await PrismClient.impressions(
+    publisherAddress,
+    publisherDomain,
+    prismWinner.campaignId,
+    prismWinner.jwt_token
+)
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Register ads clicks
 
-Check out the [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+```typescript
+// Register clicks on ads
+PrismClient.clicks(
+    address,
+    prismWinner.url,
+    prismWinner.campaignId,
+    prismWinner.jwt_token
+)
+```
+
+## Publisher Dashboard
+
+Access your analytics and earnings at the [Publisher's Dashboard](https://tint.prismprotocol.xyz/dashboard/publisher)
+
+![Dashboard](./src/img/my-domains.png)
+
+## Development
+
+```bash
+# Install dependencies
+npm install
+
+# Run development build with watch mode
+npm run dev
+
+# Run tests
+npm test
+
+# Build for production
+npm run start
+```
+
+## License
+
+MIT
