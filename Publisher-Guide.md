@@ -7,7 +7,7 @@ Publishers need to do 2 things:
 
 # Navigating the Tint application for Publishers
 
-Once we've confirmed that you're registered, connect your wallet here: https://prismprotocol.xyz/dashboard/publisher
+Once we've confirmed that you're registered, connect your wallet here: https://tint.prismprotocol.xyz/dashboard/publisher
 
 Here you should see your connected wallet address, and a list of locations where you are publshing ads. On your first visit, the list should be empty
 
@@ -16,7 +16,7 @@ Here you should see your connected wallet address, and a list of locations where
 Click the "+ ad slot" button near the top right, you will be prompted to register a location by URI where ads will be published, usually the page that has integrated the TINT SDK.
 
 ## Viewing Publisher Performance
-Once you've registered the location, it will be displayed in the table here: https://prismprotocol.xyz/dashboard/publisher along with statistics including:
+Once you've registered the location, it will be displayed in the table here: https://tint.prismprotocol.xyz/dashboard/publisher along with statistics including:
 * The total number of times an ad was displayed
 * The total number of ad clicks
 * Total revenue earned.
