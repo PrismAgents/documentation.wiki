@@ -51,7 +51,7 @@ Enter the total budget in $HONEY for your campaign. This amount will be escrowed
 When you have completed configuring your campaign click the "Create my Campaign" button. This will initiate a transaction which will transfer the $HONEY budget to the TINT smart contract and activate the campaign.
 
 ## View Campaign performance
-You can view a list of your campaigns here https://prismprotocol.xyz/list-campaign along with their performance statistics including:
+You can view a list of your campaigns here https://tint.prismprotocol.xyz/list-campaign along with their performance statistics including:
 * Campaign Name
 * Spend to Date
 * Budget Remaining
