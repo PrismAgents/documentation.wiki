@@ -15,7 +15,7 @@ yarn add prism-sdk
 
 ## Publisher SDK Demo
 
-- [Publisher website](https://prism-ads-publisher-1.netlify.app/)
+- Example [Publisher website] showing how ads can be embedded in your site (https://prism-ads-publisher-1.netlify.app/)
 - Implementation [example](https://github.com/PrismAgents/advertising-sdk-publisher-demo/blob/main/src/pages/index.tsx) with NextJS
 
 ## Usage
