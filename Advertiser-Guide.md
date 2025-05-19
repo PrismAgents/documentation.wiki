@@ -15,12 +15,12 @@ You can test how your ad content will render on publisher's pages integrating TI
 
 # Advertiser Portal
 We provide a simple UI to set up, configure, fund, and track your campaigns:
-https://prismprotocol.xyz/list-campaign
+https://tint.prismprotocol.xyz/list-campaign
 
 Note: you must have connected your wallet to view your campaigns, create a new campaign, etc.
 
 ## Setting up your campaign
-From the advertiser portal click +New Campaign button near the top right of the page, or go directly here: https://prismprotocol.xyz/create-campaign.
+From the advertiser portal click +New Campaign button near the top right of the page, or go directly here: https://tint.prismprotocol.xyz/create-campaign
 
 ### Campaign Name
 Enter a name for the campaign. This name will only appear to you on the advertiser portal so you can easily track muliple campaigns.
