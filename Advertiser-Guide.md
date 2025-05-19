@@ -11,7 +11,7 @@ Ad content has to conform to the most standard banner ad format:
 Memetic advertising is encouraged, also we encourage advertisers keep things fun, in good taste, and in good spirits in line with Berachain community standards.
 
 ## Testing
-You can test how your ad content will render on publisher's pages integrating TINT here: https://prismprotocol.xyz/client
+You can test how your ad content will render on publisher's pages integrating TINT here: https://prism-ads-publisher-1.netlify.app/
 
 # Advertiser Portal
 We provide a simple UI to set up, configure, fund, and track your campaigns:
