@@ -8,7 +8,7 @@ Ad content has to conform to the most standard banner ad format:
 * try to keep content under a few hundred kb for loading time since these will be coming from your hosted IPFS
 
 ## Notes
-Memetic advertising is encouraged, also we encourage advertisers keep things fun, in good taste, and in good spirits in line with Berachain community standards.
+Memetic advertising is encouraged (have fun, make memes), also we encourage advertisers keep things fun, in good taste, and in good spirits in line with Berachain community standards.
 
 ## Testing
 You can test how your ad content will render on publisher's pages integrating TINT here: https://prism-ads-publisher-1.netlify.app/
